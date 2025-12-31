@@ -1,4 +1,4 @@
-# The Beacon Lab**
+# The Beacon Lab
 
 ### **Learn & Grow Together**
 
