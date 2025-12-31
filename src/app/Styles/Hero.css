@@ -1,0 +1,337 @@
+/* ============================================
+   ROOT STABILIZATION
+   ============================================ */
+
+   html {
+    font-size: 16px;
+  }
+  
+  body {
+    font-size: 1rem;
+  }
+  
+  /* ============================================
+     HERO SECTION
+     ============================================ */
+  
+  .hero-container {
+    min-height: 100vh;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+    max-width: 100%;
+    background-image: url(/Images/GradBackground.svg);
+  }
+  
+  @media (max-width: 768px) {
+    .hero-container {
+      height: 100dvh;
+    }
+  }
+  
+  /* ============================================
+     DESKTOP LAYOUT (WIDTH FIX)
+     ============================================ */
+  
+  .hero-desktop {
+    display: none;
+    width: 90%;
+    max-width: 1320px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow-x: hidden;
+  }
+  
+  @media (min-width: 768px) {
+    .hero-desktop {
+      display: flex;
+    }
+  }
+  
+  /* ============================================
+     LEFT CONTENT
+     ============================================ */
+  
+  .hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 15rem;
+  }
+  
+  /* Welcome text */
+  .hero-welcome {
+    font-size: clamp(1em, 1vw, 1.4em);
+    line-height: 1;
+    margin-bottom: 0.2427em;
+    color: #1d1f1f;
+    font-family: var(--font-bricolage);
+    font-weight: 500;
+  }
+  
+  /* Headline container */
+  .hero-headline-container {
+    margin-bottom: 0.8090165em;
+    position: relative;
+  }
+  
+  /* Primary headline */
+  .hero-headline-primary {
+    font-size: clamp(4em, 5vw, 5.8em);
+    line-height: 1.0625em;
+    margin-bottom: -0.160675em;
+    font-family: var(--font-bricolage);
+    font-weight: 600;
+    letter-spacing: -0.04045em;
+    background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #5B5BD6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+  }
+
+  /* Grow wrapper for hat positioning */
+  .hero-grow-wrapper {
+    position: relative;
+    display: inline-block;
+    /* Apply gradient to ensure text is visible */
+    background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #5B5BD6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Hat animation container - Desktop */
+  .hero-grow-wrapper .hero-hat-desktop {
+    position: absolute;
+    top: -0.78em;
+    left: 1.5em;
+    right: -1em;
+    z-index: 2;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .hero-hat-container {
+    display: inline-block;
+  }
+
+  .hero-hat-image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-hat-desktop .hero-hat-image {
+    width: clamp(3em, 4vw, 4.5em);
+    height: auto;
+    object-fit: contain;
+  }
+  
+  /* Secondary headline */
+  .hero-headline-secondary {
+    font-size: clamp(6.5em, 8vw, 9.3em);
+    line-height: 1.03846em;
+    font-family: var(--font-bricolage);
+    font-weight: 700;
+    letter-spacing: -0.0249em;
+    background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #A855F7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Paragraph */
+  .hero-paragraph {
+    font-size: clamp(0.825em, 1.4vw, 1.3em);
+    color: #4F5E6E;
+    max-width: 32rem;
+    line-height: 1.333333em;
+    font-family: var(--font-raleway);
+    font-weight: 400;
+    letter-spacing: 0.070424em;
+  }
+  
+  /* Button */
+  .hero-button-container {
+    margin-top: 2.0309em;
+    display: flex;
+    align-items: center;
+  }
+  
+  .hero-button {
+    padding-left: 1.333333em;
+    padding-right: 1.333333em;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    font-size: clamp(0.9em, 1vw, 1.3em);
+    border-radius: 9999px;
+    color: white;
+    font-family: var(--font-raleway);
+    font-weight: 600;
+    background-color: #0071E3;
+    border: 2px solid var(--white-border);
+  }
+  
+  /* ============================================
+     RIGHT SIDE – ANIMATION
+     ============================================ */
+  
+  .hero-animation-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+  }
+  
+  .hero-animation-wrapper {
+    width: 100%;
+    max-width: clamp(25em, 30vw, 40em);
+    height: clamp(25em, 30vw, 40em);
+  }
+  
+  /* ============================================
+     MOBILE LAYOUT (UNCHANGED)
+     ============================================ */
+  
+  .hero-mobile {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+  
+  @media (min-width: 768px) {
+    .hero-mobile {
+      display: none;
+    }
+  }
+  
+  /* Mobile animation */
+  .hero-mobile-animation-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 5rem;
+  }
+  
+  .hero-mobile-animation-wrapper {
+    width: 14em;
+    height: 14em;
+    max-width: 100%;
+    max-height: 100%;
+  }
+  
+  /* Mobile content */
+  .hero-mobile-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    min-height: 0;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Mobile headlines */
+  .hero-mobile-headline-container {
+    margin-bottom: 0.75rem;
+  }
+  
+  .hero-mobile-headline-primary {
+    font-size: 2.2em;
+    line-height: 1.136364em;
+    margin-bottom: -0.204545em;
+    font-family: var(--font-bricolage);
+    font-weight: 600;
+    letter-spacing: -0.036364em;
+    background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #A855F7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+  }
+
+  /* Grow wrapper for hat positioning - Mobile */
+  .hero-grow-wrapper-mobile {
+    position: relative;
+    display: inline-block;
+    /* Apply gradient to ensure text is visible */
+    background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #A855F7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Hat animation container - Mobile */
+  .hero-grow-wrapper-mobile .hero-hat-mobile {
+    position: absolute;
+    top: -1.8em;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .hero-hat-mobile .hero-hat-image {
+    width: 2.5em;
+    height: auto;
+    object-fit: contain;
+  }
+  
+  .hero-mobile-headline-secondary {
+    font-size: 3.75em;
+    line-height: 1.133333em;
+    font-family: var(--font-bricolage);
+    font-weight: 700;
+    letter-spacing: -0.021333em;
+    background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #A855F7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Mobile paragraph */
+  .hero-mobile-paragraph {
+    font-size: 0.8em;
+    color: #4F5E6E;
+    max-width: 16.5em;
+    line-height: 1.25em;
+    margin-bottom: 1rem;
+    font-family: var(--font-raleway);
+    font-weight: 400;
+    letter-spacing: 0.03125em;
+  }
+  
+  /* Mobile button */
+  .hero-mobile-button-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hero-mobile-button {
+    padding-left: 1.25em;
+    padding-right: 1.25em;
+    padding-top: 0.5625em;
+    padding-bottom: 0.5625em;
+    font-size: 0.8em;
+    border-radius: 9999px;
+    color: white;
+    font-family: var(--font-raleway);
+    font-weight: 600;
+    background-color: #0071E3;
+    border: 2px solid var(--white-border);
+  }
+  

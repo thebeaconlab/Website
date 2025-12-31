@@ -1,0 +1,363 @@
+/* Vision Section Styles - Using em units for responsiveness (base: 20px = 1em) */
+
+.vision-outer-container {
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4em; /* p-2 = 8px / 20 = 0.4em */
+  max-width: 100%;
+  border-radius: 2rem; /* rounded-4xl */
+}
+
+@media (min-width: 768px) {
+  .vision-outer-container {
+    padding: 1em; /* p-5 = 20px / 20 = 1em */
+  }
+}
+
+/* Main container */
+.vision-main-container {
+  width: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border-radius: 2rem; /* rounded-4xl */
+  overflow-x: hidden;
+  padding: 0.8em; /* Add padding to prevent touching outer container border */
+  padding-bottom: 2em; /* Extra bottom padding */
+}
+
+@media (min-width: 768px) {
+  .vision-main-container {
+    min-height: 90vh; /* md:h-screen */
+    position: relative;
+    padding: 1em; /* More padding on desktop */
+    padding-bottom: 3em; /* Extra bottom padding on desktop */
+  }
+}
+
+/* Inner container */
+.vision-inner-container {
+  width: 90%;
+  max-width: 90%; /* max-w-6xl = 1152px */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  align-items: stretch; /* Ensure children stretch to full width */
+  align-self: stretch; /* Stretch to full height of parent */
+}
+
+/* Heading wrapper - positioned at top */
+.vision-heading-wrapper {
+  width: 100%;
+  max-width: 90%;
+  padding-top: 0.6em; /* Small top padding like About section (mt-3 = 12px / 20 = 0.6em) */
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0.8em; /* px-4 = 16px / 20 = 0.8 */
+  margin-bottom: 1em;
+  position: relative; /* Relative on mobile so it takes up space and prevents overlap */
+  margin-left: auto;
+  margin-right: auto;
+  z-index: 1;
+}
+
+@media (min-width: 768px) {
+  .vision-heading-wrapper {
+    padding-top: 0.8em; /* Small top padding like About section (md:mt-4 = 16px / 20 = 0.8em) */
+    padding-left: 0; /* md:px-0 */
+    padding-right: 0; /* md:px-0 */
+    position: absolute; /* Absolute on desktop */
+    top: 1em; /* Account for parent padding */
+    left: 1em;
+    right: 1em;
+    width: calc(100% - 2em); /* Account for parent padding */
+  }
+}
+
+/* Heading inner wrapper - targets the Heading component's root div */
+.vision-heading-inner {
+  width: 100%;
+}
+
+/* Heading container - flex container inside heading (targets the flex div) */
+.vision-heading-inner > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.2em; /* mb-1 = 4px / 20 = 0.2em */
+  
+}
+
+/* Heading title - "Our Vision" (targets the motion.h4 title) */
+.vision-heading-inner > div:first-child > h4:first-child,
+.vision-heading-inner > div:first-child > h4:first-child[style] {
+  font-size: 0.9925em !important; /* 19.85px / 20 = 0.9925em */
+  color: #1d1f1f !important;
+  font-family: var(--font-bricolage) !important;
+  background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #A855F7 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  font-weight: 700 !important;
+  
+}
+
+@media (min-width: 768px) {
+  .vision-heading-inner > div:first-child > h4:first-child,
+  .vision-heading-inner > div:first-child > h4:first-child[style] {
+    font-size: 1.606em !important; /* md:text-[32.12px] = 32.12px / 20 = 1.606em */
+    
+  }
+}
+
+/* Heading subtitle - "Background" (targets the motion.h4 subtitle) */
+.vision-heading-inner > div:first-child > h4:last-child,
+.vision-heading-inner > div:first-child > h4:last-child[style] {
+  font-size: 0.4em !important; /* 8px / 20 = 0.4em */
+  color: #1d1f1f !important;
+  text-transform: uppercase !important;
+  font-family: var(--font-bricolage) !important;
+  font-weight: 400 !important;
+}
+
+@media (min-width: 768px) {
+  .vision-heading-inner > div:first-child > h4:last-child,
+  .vision-heading-inner > div:first-child > h4:last-child[style] {
+    font-size: 0.6em !important; /* md:text-[12px] = 12px / 20 = 0.6em */
+  }
+}
+
+/* Heading divider line (targets the divider div) */
+.vision-heading-inner > div:last-child,
+.vision-heading-inner > div:last-child[style] {
+  max-width: 100%; /* max-w-6xl = 1152px */
+  margin-top: 0.2em !important; /* my-1 = 4px / 20 = 0.2em */
+  margin-bottom: 0.2em !important; /* my-1 = 4px / 20 = 0.2em */
+  height: 0.025em !important; /* h-[0.5px] = 0.5px / 20 = 0.025em */
+  background: linear-gradient(90deg, #0071E3 0%, #5B5BD6 60%, #A855F7 100%) !important;
+
+}
+
+
+/* Flex container for content and image - centered in main container */
+.vision-flex-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  width: 100%;
+  max-width: 72em;
+  overflow-x: hidden;
+  margin-top: 0.5em; /* Small top margin, heading already has margin-bottom */
+  margin-bottom: 1em;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0.5em; /* Small side padding to prevent touching borders */
+  padding-right: 0.5em;
+}
+
+@media (min-width: 768px) {
+  .vision-flex-container {
+    flex-direction: row; /* md:flex-row */
+    gap: 1em; /* Increased gap to create more space between content and image */
+    justify-content: space-between; /* Distribute space evenly */
+    align-items: center; /* Center align items vertically */
+    position: absolute;
+    top: calc(50% + 1.5em); /* Adjust to account for heading height */
+    left: 50%;
+    width: 100%;
+    max-width: 72em;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    padding-left: 1em; /* Account for parent padding */
+    padding-right: 1em;
+    box-sizing: border-box;
+  }
+}
+
+/* Image container */
+.vision-image-container {
+  order: 1;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 13em; /* 260px / 20 = 13em */
+  height: 11.5em; /* 230px / 20 = 11.5em */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .vision-image-container {
+    order: 2; /* md:order-2 */
+    max-width: 22.5em; /* md:max-w-[450px] = 450px / 20 = 22.5em */
+    height: 20em; /* md:h-[400px] = 400px / 20 = 20em */
+  }
+}
+
+@media (min-width: 1420px) {
+  .vision-image-container {
+    max-width: 25.3125em; /* Scale: 22.5em * 1.125 */
+    height: 22.5em; /* Scale: 20em * 1.125 */
+  }
+}
+
+@media (min-width: 1536px) {
+  .vision-image-container {
+    max-width: 28.6875em; /* Scale: 22.5em * 1.275 */
+    height: 25.5em; /* Scale: 20em * 1.275 */
+  }
+}
+
+/* Image - full width */
+.vision-image-full {
+  width: 100%;
+  height: auto;
+}
+
+/* Image - 90% width (for inspiration) */
+.vision-image-ninety {
+  width: 90%;
+  height: auto;
+}
+
+/* Content container */
+.vision-content-container {
+  order: 2;
+  border-radius: 2rem; /* rounded-4xl */
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding-top: 1em; /* py-5 = 20px / 20 = 1em */
+  padding-bottom: 3.6em; /* pb-18 = 72px / 20 = 3.6em */
+  padding-left: 1em; /* px-5 = 20px / 20 = 1em */
+  padding-right: 1em; /* px-5 = 20px / 20 = 1em */
+  background-color: rgba(234, 243, 255, 0.8); /* bg-[#EAF3FF]/80 */
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .vision-content-container {
+    order: 1; /* md:order-1 */
+    max-width: 40em; /* md:max-w-[800px] = 800px / 20 = 40em */
+    padding-top: 1.6em; /* md:py-8 = 32px / 20 = 1.6em */
+    padding-bottom: 4em; /* md:pb-20 = 80px / 20 = 4em */
+    padding-left: 2em; /* md:px-10 = 40px / 20 = 2em */
+    padding-right: 2em; /* md:px-10 = 40px / 20 = 2em */
+  }
+}
+
+/* Min height container */
+.vision-min-height-container {
+  min-height: 12em; /* 240px / 20 = 12em */
+  overflow: hidden;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .vision-min-height-container {
+    min-height: 16em; /* md:min-h-[320px] = 320px / 20 = 16em */
+  }
+}
+
+/* Content wrapper */
+.vision-content-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Subheading - 26px = 1.3em (mobile), 40px = 2em (desktop) */
+.vision-subheading {
+  font-size: 1.3em; /* 26px / 20 = 1.3em */
+  color: #1d1f1f;
+  margin-bottom: 0.6em; /* mb-3 = 12px / 20 = 0.6em */
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-bricolage);
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .vision-subheading {
+    font-size: 2em; /* md:text-[40px] = 40px / 20 = 2em */
+    margin-bottom: 1.2em; /* md:mb-6 = 24px / 20 = 1.2em */
+  }
+}
+
+/* Subheading span wrapper */
+.vision-subheading-span {
+  position: relative;
+  display: inline-block;
+}
+
+/* Highlight span */
+.vision-highlight-span {
+  position: absolute;
+  left: 0;
+  height: 35%;
+  background-color: #6FC9FF;
+  z-index: -10;
+  bottom: 15%;
+}
+
+/* Paragraph container - 14px = 0.7em (mobile), 16px = 0.8em (desktop) */
+.vision-paragraph-container {
+  font-size: 0.7em; /* 14px / 20 = 0.7em */
+  line-height: 1.428571em; /* 20px / 14 = 1.428571em (relative to 14px font-size) */
+  color: #1d1f1f;
+  font-family: var(--font-raleway);
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .vision-paragraph-container {
+    font-size: 0.8em; /* md:text-[16px] = 16px / 20 = 0.8em */
+    line-height: 1.5em; /* md:leading-[150%] = 1.5em (relative to 16px font-size) */
+  }
+}
+
+@media (min-width: 1420px) {
+  .vision-paragraph-container {
+    font-size: 0.9em;
+  }
+}
+
+@media (min-width: 1536px) {
+  .vision-paragraph-container {
+    font-size: 1.02em;
+  }
+}
+
+/* Paragraph spacing */
+.vision-paragraph-container > * + * {
+  margin-top: 0.4em; /* space-y-2 = 8px / 20 = 0.4em */
+}
+
+@media (min-width: 768px) {
+  .vision-paragraph-container > * + * {
+    margin-top: 0.6em; /* md:space-y-3 = 12px / 20 = 0.6em */
+  }
+}
+
+/* Button container */
+.vision-button-container {
+  position: absolute;
+  bottom: 0.6em; /* bottom-3 = 12px / 20 = 0.6em */
+  right: 0.6em; /* right-3 = 12px / 20 = 0.6em */
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .vision-button-container {
+    bottom: 0.6em; /* md:bottom-3 = 12px / 20 = 0.6em */
+    right: 0.6em; /* md:right-3 = 12px / 20 = 0.6em */
+  }
+}
+
+
+

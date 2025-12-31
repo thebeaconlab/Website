@@ -1,0 +1,264 @@
+{
+  "site": {
+    "name": "The Beacon Lab"
+  },
+  "header": {
+    "menu": [
+      { "label": "Home", "url": "#hero" },
+      { "label": "Vision", "url": "#vision" },
+      { "label": "About", "url": "#about" },
+      { "label": "Offerings", "url": "#offerings" }
+    ],
+    "cta": {
+      "label": "Sign Up",
+      "url": "#contact"
+    }
+  },
+  "heroSection": {
+    "welcome": "Welcome to The Beacon Lab",
+    "paragraph": "A learning ecosystem empowering individuals and institutions through education, mentoring, and innovation.",
+    "cta": {
+      "label": "Sign Up",
+      "url": "#contact"
+    }
+  },
+  "visionSection": {
+    "heading": {
+      "title": "Our Vision",
+      "subtitle": "Our Story"
+    },
+    "content": {
+      "vision": {
+        "subheading": "What we tend to be",
+        "paragraphs": [
+          "At The Beacon Lab, we aspire to build a holistic learning ecosystem that nurtures curiosity, competence, and confidence. We believe that learning should not stop at academics — it should inspire growth at every level: personal, professional, and institutional.",
+          "Our vision is to create a space where students strengthen their fundamentals, professionals prepare for leadership, and educators evolve to make classrooms more impactful. We aim to bridge the gaps between schooling, career readiness, and education development — shaping not just successful individuals, but thoughtful contributors to society — we're building a community driven by learning, mentorship, and innovation."
+        ],
+        "buttonText": "Know more",
+        "image": "/Images/OurVision.svg"
+      },
+      "inspiration": {
+        "subheading": "What inspired us",
+        "paragraphs": [
+          "The Beacon Lab was born from a deep, personal connection with learning. From a young age, Abhishek found joy in academics and realised early on how a good teacher can change the direction of a student’s life.",
+          "Abhishek’s journey as an educator with Make A Difference (MAD)—teaching Mathematics to underprivileged children—revealed the true power of education in building confidence and expanding opportunities. Later, while working as a content developer and educator at BYJU’S, this belief grew stronger: education was never just about lessons, but about creating meaningful, lasting impact."
+        ],
+        "buttonText": "Previous",
+        "image": "/Images/OurVision2.svg"
+      }
+    }
+  },
+  "aboutSection": {
+    "heading": {
+      "title": "About Us",
+      "subtitle": "Education & Experience"
+    },
+    "items": [
+      {
+        "id": 0,
+        "title": "Indian Institute of Management Kozhikode",
+        "image": "/Images/IIMKDispay.jpg",
+        "content": [
+          "Abhishek did his MBA from IIM Kozhikode, where he developed a strong foundation in strategy, leadership, and structured problem-solving.",
+          "He worked on real-world business cases that sharpened his analytical thinking and decision-making abilities.",
+          "His time at IIMK deepened his understanding of how people learn, stay motivated, and perform in high-pressure environments.",
+          "This experience enables him to mentor MBA aspirants with clarity and design coaching programs that are systematic and outcomes-driven.",
+          "It also shapes his consulting mindset, which he now applies to building scalable solutions for public education."
+        ]
+      },
+      {
+        "id": 1,
+        "title": "BITS Pilani - Computer Science Engineering",
+        "image": "/Images/BITSDisplay.jpg",
+        "content": [
+          "Abhishek completed his B.Tech in Computer Science from BITS Pilani, where he built a strong foundation in coding, programming, and computational thinking.",
+          "He gained hands-on experience in writing efficient code, building applications, and understanding how software solves real-world problems.",
+          "The academically rigorous environment strengthened his logical reasoning and structured, step-by-step problem-solving skills.",
+          "These technical abilities now help him design tech-enabled coaching processes and mentor students pursuing competitive academic and tech pathways.",
+          "His grounding in programming also supports his long-term vision of building digital tools and platforms for public education."
+        ]
+      },
+      {
+        "id": 2,
+        "title": "AAFT Noida - Film production and journalism",
+        "image": "/Images/AAFTDisplay.jpg",
+        "content": [
+          "Abhishek studied film production and journalism at AAFT Noida, where he mastered the craft of storytelling and visual communication.",
+          "He learned to simplify complex ideas and present them in engaging, relatable formats for diverse audiences.",
+          "His training in scripting, editing, and narrative design now helps him create high-quality educational content.",
+          "This background gives his coaching a unique clarity and creativity that makes learning memorable for students.",
+          "It also strengthens his ability to design communication-led interventions in public education systems."
+        ]
+      }
+    ]
+  },
+  "experienceSection": {
+    "cards": [
+      {
+        "id": "c1",
+        "icon": "1",
+        "title": "Make A Difference (MAD) – Education Mentor",
+        "description": "Abhishek volunteered as an Education Mentor, teaching Mathematics to underprivileged children. This experience shaped his understanding of learning gaps, motivational challenges, and how structured teaching can transform outcomes for students with limited resources. It also strengthened his belief that quality education must be accessible to every child, not just the privileged few.",
+        "timelineContent": " Abhishek leveraged his teaching and mathematics expertise to educate underprivileged students, creating meaningful value for society.",
+        "bgImage": "/Images/MAD.avif"
+      },
+      {
+        "id": "c2",
+        "icon": "2",
+        "title": "Byju's – Lead Content Developer & Maths Educator",
+        "description": "At Byju's, Abhishek led the creation of engaging Mathematics content for 300,000 students and served as Lead Educator for Grades 6–10. He improved student engagement by 25% and increased course completion by 20% through clear, relatable teaching strategies. He also enhanced content production efficiency by 30% and worked closely with media teams to deliver high-quality learning experiences. This work sharpened his expertise in pedagogy, curriculum design, and scalable digital education — foundations that now power The Beacon Lab's coaching and learning solutions.",
+        "timelineContent": "Abhishek used his presentation and teaching skils to make concepts easier, to teach in interesting ways and used technology to reach millions of students.",
+        "bgImage": "/Images/Byjus.jpg"
+      },
+      {
+        "id": "c3",
+        "icon": "3",
+        "title": "Sanjhi Sikhiya – Program Manager",
+        "description": "At Sanjhi Sikhiya, Abhishek worked on strengthening Punjab's public education system by leading data analytics, field operations, and government partnerships. He streamlined monitoring processes and helped improve on-ground delivery of school initiatives. This experience gave him firsthand exposure to systemic challenges, policy implementation barriers, and the realities of government-school ecosystems. It now enables him to design practical, impact-focused solutions for public education through The Beacon Lab.",
+        "timelineContent": "Abhishek realized that improving public education requires educated individuals to actively step in and strengthen a system that remains underserved in the country.",
+        "bgImage": "/Images/Sanjhi-Sikhiya.png"
+      }
+    ]
+  },
+  "offeringsSection": {
+    "heading": {
+      "title": "Offerings",
+      "subtitle": "Counselling & Courses"
+    },
+    "mbaCounselling": {
+      "title": "MBA Counselling",
+      "paragraphs": [
+        "MBA Counselling at The Beacon Lab goes beyond basic profile editing — we build your MBA journey from the ground up with research-backed strategy, storytelling frameworks, and 1:1 mentorship from experts with consulting, tech, and education backgrounds. We don't use templates; every application is crafted uniquely around your strengths, data-driven positioning, and career clarity.",
+        "Our USP is end-to-end intellectual partnership: we think with you, refine your goals, sharpen your narrative, and prepare you to perform confidently at any interview. This is not guidance — it's personalised transformation."
+      ],
+      "image": "/Images/Consulling.svg",
+      "cardsHeader": {
+        "title": "Personalised 1:1 Mentorship",
+        "subtitle": "Our Services"
+      },
+      "cards": [
+        {
+          "title": "Interview Prep",
+          "description": "by field expert consultants",
+          "icon": "/assets/mentor.svg",
+          "readMore": "READ MORE",
+          "hoverContent": "We prepare you to answer interviews with structure, confidence, and clarity under pressure. Through mock interviews and feedback, we help you articulate your thinking, defend your decisions, and deliver concise, high-impact responses—not rehearsed answers."
+        },
+        {
+          "title": "Profile Building",
+          "description": "sharpen and curate your goals",
+          "icon": "/assets/strategy.svg",
+          "readMore": "READ MORE",
+          "hoverContent": "We help you build a coherent professional brand across your CV, LinkedIn, and interview story. Your experiences are strategically positioned to signal credibility, progression, and intent, making you stand out to hiring managers, recruiters and The B-School."
+        },
+        {
+          "title": "CV Refining",
+          "description": "resumes that gets you shortlisted",
+          "icon": "/assets/resumestructure.svg",
+          "readMore": "READ MORE",
+          "hoverContent": "We transform your CV into a recruiter-ready narrative that highlights impact, not just responsibilities. Every bullet is refined to showcase quantifiable outcomes, clarity of thought, and role–fit, tailored to your target industry and job level."
+        }
+      ]
+    },
+    "courses": {
+      "title": "Courses",
+      "paragraphs": [
+        "Our courses combine concept mastery with real-world application and personalised attention — something most coaching classes fail to integrate. We simplify tough concepts using intuitive explanations, visual thinking, and problem-solving techniques built from years of experience teaching 300,000+ students.",
+        "What sets us apart is a learning experience that adapts to each student. Small batches, detailed feedback, doubt support, and structured learning systems help build long-term confidence instead of rote learning. Whether it's school Maths, competitive Quant, or C programming, the focus stays on clarity, logic, curiosity, and skills that last for life."
+      ],
+      "image": "/Images/Courses.svg",
+      "launchingSoon": {
+        "title": "Launching Soon",
+        "courses": [
+          {
+            "id": 1,
+            "title": "MASTERY PROGRAM",
+            "subtitle": "Mathematics grade (6th - 12th)",
+            "image": "/Images/Maths.png"
+          },
+          {
+            "id": 2,
+            "title": "CRASH COURSE",
+            "subtitle": "C (Programming language)",
+            "image": "/Images/C.png"
+          },
+          {
+            "id": 3,
+            "title": "CORE CONCEPTS",
+            "subtitle": "Quantitative Aptitude",
+            "image": "/Images/QA.png"
+          }
+        ]
+      }
+    }
+  },
+  "contactSection": {
+    "heading": {
+      "title": "Contact",
+      "subtitle": "LET'S CONNECT"
+    },
+    "form": {
+      "title": "Get in Touch",
+      "subtitle": "let's learn and grow together",
+      "firstNameLabel": "First Name*",
+      "firstNamePlaceholder": "Enter First Name",
+      "lastNameLabel": "Last Name*",
+      "lastNamePlaceholder": "Enter Last Name",
+      "emailLabel": "Email*",
+      "emailPlaceholder": "Enter email",
+      "phoneLabel": "Phone Number (Optional)",
+      "phonePlaceholder": "Enter phone number",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Write a message",
+      "submitButton": "Submit"
+    },
+    "email": "thebeaconlab2025@gmail.com",
+    "image": "/Images/Contact.svg"
+  },
+  "privacyPolicy": {
+    "lastUpdated": "31st December 2025",
+    "intro": "At **The Beacon Lab**, we value your trust and are committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and safeguard your personal information when you visit our website or contact us through our forms. By using this website, you agree to the terms outlined in this policy.",
+    "sections": [
+      {
+        "title": "1. Information We Collect",
+        "content": "We collect personal information only when you voluntarily submit it through our contact or sign-up forms. This may include your first name, last name, email address, phone number (if provided), and any message or enquiry you choose to share with us. At this stage, we do not collect payment details, academic records, or any sensitive personal information."
+      },
+      {
+        "title": "2. How We Use Your Information",
+        "content": "The information you provide is used solely to respond to your queries, communicate with you about upcoming courses or offerings you have expressed interest in, and understand user interest to improve our educational services. Your information is not used for unsolicited communication and is limited strictly to the purpose for which it was shared."
+      },
+      {
+        "title": "3. Data Storage and Security",
+        "content": "We implement reasonable administrative, technical, and organizational safeguards to protect your personal information against unauthorized access, misuse, loss, or disclosure. Access to collected data is restricted to authorized individuals only. While we strive to protect your data, no method of electronic storage or transmission over the internet can be guaranteed to be completely secure."
+      },
+      {
+        "title": "4. Sharing of Information",
+        "content": "We do not sell, rent, or trade your personal information to third parties. Information may be disclosed only if required to comply with legal obligations, enforce our rights, or protect the safety and integrity of The Beacon Lab and its users."
+      },
+      {
+        "title": "5. Cookies and Tracking Technologies",
+        "content": "At present, The Beacon Lab does not use cookies or tracking technologies to collect personal data. Should this change in the future, this Privacy Policy will be updated to reflect such practices."
+      },
+      {
+        "title": "6. Third-Party Links",
+        "content": "Our website may contain links to third-party websites for informational purposes. The Beacon Lab is not responsible for the privacy practices or content of external websites, and users are encouraged to review the privacy policies of those sites independently."
+      }
+    ]
+  },
+  "footerSection": {
+    "overlayText": {
+      "desktop": {
+        "line1": "THE BEACON",
+        "line2": "LAB"
+      },
+      "mobile": {
+        "line1": "THE",
+        "line2": "BEACON",
+        "line3": "LAB"
+      }
+    },
+    "copyright": "2026 © THE BEACON LAB. All rights reserved.",
+    "privacyButton": "PRIVACY POLICIES"
+  }
+}
+
